@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="Bootcamp-ibm-bob-ia-empresarial-banner.gif" alt="Banner Bootcamp IBM Bob - Rafael Ornelas Tozato" title="Bootcamp IBM Bob — IA de Nível Empresarial" width="100%">
+  <img src="bootcamp-ibm-bob-ia-empresarial-banner.gif" alt="Banner Bootcamp IBM Bob - Rafael Ornelas Tozato" title="Bootcamp IBM Bob — IA de Nível Empresarial" width="100%">
 </div>
 
 <br>
