@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
   <img src="bootcamp-ibm-bob-ia-empresarial-banner.gif" alt="Banner Bootcamp IBM Bob - Rafael Ornelas Tozato" title="Bootcamp IBM Bob — IA de Nível Empresarial" width="100%">
 </div>
 
@@ -11,10 +11,13 @@
   <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Licença MIT">
 </p>
 
-# Bootcamp IBM Bob: IA de Nível Empresarial para Desenvolvedores e Tech Leaders
+<p align="center">
+  <a href="Certificado_Bootcamp_IBM_Bob_IA_Nivel_Empresarial_Desenvolvedores_Tech_Leaders_2026.pdf">
+    <img src="https://img.shields.io/badge/Certificado-IBM%20Bob%20(PDF)-054ADA?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Certificado Bootcamp IBM Bob em PDF">
+  </a>
+</p>
 
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
+# Bootcamp IBM Bob: IA de Nível Empresarial para Desenvolvedores e Tech Leaders
 
 Repositório estruturado para consolidar a jornada completa de capacitação, módulos teóricos, práticas de desenvolvimento e projetos executados no programa patrocinado pela **IBM** em parceria com a **DIO**, com foco em versionamento profissional e agentes de IA.
 
