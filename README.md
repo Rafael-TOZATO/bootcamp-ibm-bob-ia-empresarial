@@ -1,13 +1,14 @@
-<div align="center">
-  <img src="banner-ibm-bob.svg" width="100%" alt="Banner Bootcamp IBM Bob - Rafael Ornelas Tozato">
+ <div align="center">
+  <img src="Bootcamp-ibm-bob-ia-empresarial-banner.gif" alt="Banner Bootcamp IBM Bob - Rafael Ornelas Tozato" title="Bootcamp IBM Bob — IA de Nível Empresarial" width="100%">
 </div>
 
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/IBM%20Bob-Bootcamp-054ADA?style=flat-square&logo=ibm&logoColor=white" alt="IBM Bob Bootcamp">
-  <img src="https://img.shields.io/badge/Python-IA-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="Licença MIT">
+  <img src="https://img.shields.io/badge/IBM%20Bob-Bootcamp-054ADA?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Bob Bootcamp">
+  <img src="https://img.shields.io/badge/AI%20Agents-MCP%20%26%20Context-007ACC?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="AI Agents e MCP">
+  <img src="https://img.shields.io/badge/Python-IA-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
+  <img src="https://img.shields.io/badge/Licen%C3%A7a-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="Licença MIT">
 </p>
 
 # Bootcamp IBM Bob: IA de Nível Empresarial para Desenvolvedores e Tech Leaders
